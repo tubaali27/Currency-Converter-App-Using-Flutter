@@ -1,16 +1,21 @@
-# fyp
+# Currency Converter Flutter App
 
-A new Flutter project.
+Overview
 
-## Getting Started
+Currency Converter is a Flutter-based mobile application that provides real-time currency conversion between multiple international currencies. The app uses exchange rate APIs to fetch updated currency values and allows users to convert amounts quickly through a simple and user-friendly interface.
 
-This project is a starting point for a Flutter application.
+Features
 
-A few resources to get you started if this is your first Flutter project:
+The application enables users to select source and target currencies, enter an amount, and instantly view the converted result. It supports multiple currencies, real-time exchange rates, responsive design, and smooth navigation for an enhanced user experience.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Tech Stack
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+The project is built using Flutter and Dart for cross-platform mobile development. API integration is used to retrieve live exchange rates, while custom UI components ensure a clean and interactive design.
+
+Project Structure
+
+The app follows an organized structure with separate folders for components, functions, models, screens, and utilities, making the code clean, scalable, and maintainable.
+
+Purpose
+
+This project was developed to practice Flutter app development, API integration, state management, and UI design while creating a practical utility application for daily use.
